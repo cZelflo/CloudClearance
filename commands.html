@@ -1,56 +1,115 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-lang="en" data-title-en="Commands | CloudClearance" data-title-fr="Commandes | CloudClearance">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CloudClearance | Commands</title>
-    <link rel="icon" type="image/png" href="https://i.imgur.com/RJDK212.png">
-    <link rel="stylesheet" href="styles.css"> <!-- Link to the external CSS file -->
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Commands | CloudClearance</title>
+	<meta name="description" content="The 12 CloudClearance commands: METAR, TAF, runway wind, airports, flights, VATSIM and IVAO.">
+	<meta property="og:title" content="Commands | CloudClearance">
+	<meta property="og:description" content="The 12 CloudClearance commands: METAR, TAF, runway wind, airports, flights, VATSIM and IVAO.">
+	<meta property="og:image" content="https://czelflo.github.io/CloudClearance/assets/logo.jpg">
+	<link rel="icon" type="image/png" href="assets/favicon.png">
+	<link rel="stylesheet" href="styles.css">
+	<script src="script.js"></script>
 </head>
 <body>
-    <!-- Header Section -->
-    <header>
-        <h1>☁️ CloudClearance - Commands</h1>
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="commands.html">Commands</a>
-            <a href="roadmap.html">Roadmap</a>
-            <a href="community.html">Community</a>
-        </nav>        
-    </header>
-
-    <!-- Commands Section -->
-    <div class="container">
-        <h2>🛠️ Available Commands</h2>
-        
-        <h4>/metar</h4>
-        <p><i class="fas fa-info-circle"></i><strong>Description:</strong> Get the METAR for a given airport ICAO code.</p>
-        <p><i class="fas fa-terminal"></i><strong>Usage:</strong></p>
-        <ul>
-            <li><strong>Command:</strong> /metar</li>
-            <li><strong>Options:</strong> <em>icao</em> (required): The ICAO code of the airport (4 characters).</li>
-            <li><strong>Example:</strong> /metar icao:LFPG</li>
-        </ul>
-
-        <h4>/airportinfo</h4>
-        <p><i class="fas fa-info-circle"></i><strong>Description:</strong> Get detailed information about an airport by ICAO code.</p>
-        <p><i class="fas fa-terminal"></i><strong>Usage:</strong></p>
-        <ul>
-            <li><strong>Command:</strong> /airportinfo</li>
-            <li><strong>Options:</strong> <em>icao</em> (required): The ICAO code of the airport (4 characters).</li>
-            <li><strong>Example:</strong> /airportinfo icao:LFPG</li>
-        </ul>
-
-        <h4>/help</h4>
-        <p><i class="fas fa-info-circle"></i><strong>Description:</strong> List all available commands.</p>
-        <p><i class="fas fa-terminal"></i><strong>Usage:</strong></p>
-        <ul>
-            <li><strong>Command:</strong> /help</li>
-        </ul>
-    </div>
-
-    <footer>
-        <p>&copy; 2024 CloudClearance. All rights reserved.</p>
-    </footer>
+	<header class="top">
+		<div class="wrap">
+			<a class="brand" href="index.html"><img src="assets/logo.jpg" alt="" width="40" height="40">CloudClearance</a>
+			<nav>
+				<a href="commands.html" aria-current="page"><span lang="en">Commands</span><span lang="fr">Commandes</span></a>
+				<a href="roadmap.html"><span lang="en">What’s new</span><span lang="fr">Nouveautés</span></a>
+				<a href="community.html"><span lang="en">Support</span><span lang="fr">Aide</span></a>
+			</nav>
+			<button class="language" type="button"><span lang="en">Français</span><span lang="fr">English</span></button>
+		</div>
+	</header>
+	<main>
+		<div class="page-title"><div class="wrap">
+			<h1><span lang="en">Commands</span><span lang="fr">Commandes</span></h1>
+			<p><span lang="en">Give an airport by name, ICAO code or IATA code: Nantes, LFRS and NTE all work. Very small airfields need their ICAO code.</span><span lang="fr">Donne un aéroport par son nom, son code OACI ou son code IATA : Nantes, LFRS et NTE marchent. Pour un tout petit terrain, utilise son code OACI.</span></p>
+		</div></div>
+		<div class="wrap page">
+			<h2><span lang="en">Weather</span><span lang="fr">Météo</span></h2>
+			<dl class="commands">
+			<div class="command">
+				<dt>/metar</dt>
+				<dd><span lang="en">Current weather, decoded: wind, visibility, ceiling, temperature, pressure and flight category. The raw report is included.</span><span lang="fr">Météo actuelle, décodée : vent, visibilité, plafond, température, pression et catégorie de vol. Le bulletin brut est inclus.</span>
+					<p class="example"><span lang="en">Example:</span><span lang="fr">Exemple :</span> <span class="line"><span lang="en"><code>/metar airport:Nantes</code></span><span lang="fr"><code>/metar terrain:Nantes</code></span></span></p></dd>
+			</div>
+			<div class="command">
+				<dt>/taf</dt>
+				<dd><span lang="en">Forecast for the coming hours, period by period.</span><span lang="fr">Prévisions des prochaines heures, période par période.</span>
+					<p class="example"><span lang="en">Example:</span><span lang="fr">Exemple :</span> <span class="line"><span lang="en"><code>/taf airport:LFPG</code></span><span lang="fr"><code>/taf terrain:LFPG</code></span></span></p></dd>
+			</div>
+			<div class="command">
+				<dt>/runway</dt>
+				<dd><span lang="en">Headwind and crosswind on each runway, worked out from the latest METAR.</span><span lang="fr">Vent de face et de travers sur chaque piste, calculé avec le dernier METAR.</span>
+					<p class="example"><span lang="en">Example:</span><span lang="fr">Exemple :</span> <span class="line"><span lang="en"><code>/runway airport:LFRS</code></span><span lang="fr"><code>/runway terrain:LFRS</code></span></span></p></dd>
+			</div>
+		</dl>
+			<h2><span lang="en">Airports and flights</span><span lang="fr">Aéroports et vols</span></h2>
+			<dl class="commands">
+			<div class="command">
+				<dt>/airportinfo</dt>
+				<dd><span lang="en">Runways, frequencies, navaids and a map link.</span><span lang="fr">Pistes, fréquences, balises et lien vers la carte.</span>
+					<p class="example"><span lang="en">Example:</span><span lang="fr">Exemple :</span> <span class="line"><span lang="en"><code>/airportinfo airport:JFK</code></span><span lang="fr"><code>/airportinfo terrain:JFK</code></span></span></p></dd>
+			</div>
+			<div class="command">
+				<dt>/flightstatus</dt>
+				<dd><span lang="en">A real flight: times, delay, terminal, gate and progress.</span><span lang="fr">Un vol réel : horaires, retard, terminal, porte et progression.</span>
+					<p class="example"><span lang="en">Example:</span><span lang="fr">Exemple :</span> <span class="line"><span lang="en"><code>/flightstatus flightnumber:AF1234</code></span><span lang="fr"><code>/flightstatus vol:AF1234</code></span></span></p></dd>
+			</div>
+		</dl>
+			<h2><span lang="en">Online flight simulation</span><span lang="fr">Simulation en ligne</span></h2>
+			<dl class="commands">
+			<div class="command">
+				<dt>/vatsim</dt>
+				<dd><span lang="en">Live on VATSIM: an airport with its controllers, ATIS, departures and arrivals, or one pilot or controller.</span><span lang="fr">En direct sur VATSIM : un aéroport avec ses contrôleurs, son ATIS, ses départs et ses arrivées, ou bien un pilote ou un contrôleur.</span>
+					<p class="example"><span lang="en">Example:</span><span lang="fr">Exemple :</span> <span class="line"><span lang="en"><code>/vatsim airport airport:LFPG</code></span><span lang="fr"><code>/vatsim terrain terrain:LFPG</code></span></span><span class="line"><span lang="en"><code>/vatsim callsign callsign:AFR1234</code></span><span lang="fr"><code>/vatsim indicatif indicatif:AFR1234</code></span></span></p></dd>
+			</div>
+			<div class="command">
+				<dt>/ivao</dt>
+				<dd><span lang="en">The same, on IVAO.</span><span lang="fr">La même chose, sur IVAO.</span>
+					<p class="example"><span lang="en">Example:</span><span lang="fr">Exemple :</span> <span class="line"><span lang="en"><code>/ivao airport airport:LFPG</code></span><span lang="fr"><code>/ivao terrain terrain:LFPG</code></span></span></p></dd>
+			</div>
+		</dl>
+			<h2><span lang="en">General</span><span lang="fr">Général</span></h2>
+			<dl class="commands">
+			<div class="command">
+				<dt>/favorite</dt>
+				<dd><span lang="en">Saves your airport. After that, <code>/metar</code> alone is enough.</span><span lang="fr">Enregistre ton aéroport. Ensuite, <code>/metar</code> tout seul suffit.</span>
+					<p class="example"><span lang="en">Example:</span><span lang="fr">Exemple :</span> <span class="line"><span lang="en"><code>/favorite set airport:Nantes</code></span><span lang="fr"><code>/favorite set terrain:Nantes</code></span></span></p></dd>
+			</div>
+			<div class="command">
+				<dt>/utc</dt>
+				<dd><span lang="en">The current UTC time, next to your local time.</span><span lang="fr">L’heure UTC, à côté de ton heure locale.</span></dd>
+			</div>
+			<div class="command">
+				<dt>/help</dt>
+				<dd><span lang="en">All the commands, ready to click.</span><span lang="fr">Toutes les commandes, prêtes à cliquer.</span></dd>
+			</div>
+			<div class="command">
+				<dt>/info</dt>
+				<dd><span lang="en">About the bot, with its links.</span><span lang="fr">À propos du bot, avec ses liens.</span></dd>
+			</div>
+			<div class="command">
+				<dt>/ping</dt>
+				<dd><span lang="en">Checks that the bot is responding.</span><span lang="fr">Vérifie que le bot répond.</span></dd>
+			</div>
+		</dl>
+		</div>
+	</main>
+	<footer>
+		<div class="wrap">
+			<p><span lang="en">CloudClearance is made for flight simulation and curiosity. Never use it for real-world navigation.</span><span lang="fr">CloudClearance est fait pour la simulation et la curiosité. Ne l’utilise jamais pour la navigation réelle.</span></p>
+			<nav>
+				<a href="privacy-policy.html"><span lang="en">Privacy policy</span><span lang="fr">Confidentialité</span></a>
+				<a href="terms-of-service.html"><span lang="en">Terms of service</span><span lang="fr">Conditions d’utilisation</span></a>
+				<a href="https://github.com/cZelflo/CloudClearance">GitHub</a>
+				<a href="https://github.com/sponsors/czelflo"><span lang="en">Support the project</span><span lang="fr">Soutenir le projet</span></a>
+			</nav>
+		</div>
+	</footer>
 </body>
 </html>

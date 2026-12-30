@@ -1,141 +1,82 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-lang="en" data-title-en="What’s new | CloudClearance" data-title-fr="Nouveautés | CloudClearance">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CloudClearance | Roadmap</title>
-    <link rel="icon" type="image/png" href="https://i.imgur.com/RJDK212.png">
-    <link rel="stylesheet" href="styles.css"> <!-- Link to the external CSS file -->
-    <style>
-        /* Timeline container */
-        .timeline {
-            position: relative;
-            max-width: 1000px;
-            margin: 0 auto;
-        }
-
-        /* Each timeline element */
-        .timeline-content {
-            padding: 10px 40px;
-            position: relative;
-            background-color: #f9f9f9;
-            border-radius: 6px;
-            margin-bottom: 20px;
-        }
-
-        /* Left and right markers */
-        .timeline-content::after {
-            content: '';
-            position: absolute;
-            width: 25px;
-            height: 25px;
-            right: -15px;
-            background-color: #2196F3;
-            border: 4px solid #fff;
-            top: 15px;
-            border-radius: 50%;
-            z-index: 1;
-        }
-
-        /* Special styling and animation for the official launch */
-        .launch {
-            background-color: #ffe680;
-            box-shadow: 0 0 20px rgba(255, 255, 0, 0.8), 0 0 30px rgba(255, 165, 0, 0.6);
-            animation: glow 2s infinite, bounce 2s ease-in-out;
-        }
-
-        @keyframes glow {
-            0% { box-shadow: 0 0 20px rgba(255, 255, 0, 0.8), 0 0 30px rgba(255, 165, 0, 0.6); }
-            50% { box-shadow: 0 0 40px rgba(255, 255, 0, 1), 0 0 60px rgba(255, 165, 0, 0.8); }
-            100% { box-shadow: 0 0 20px rgba(255, 255, 0, 0.8), 0 0 30px rgba(255, 165, 0, 0.6); }
-        }
-
-        @keyframes bounce {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-10px); }
-        }
-
-        /* Alternating colors for sections */
-        .timeline-content:nth-child(even) {
-            background-color: #e6f7ff;
-        }
-
-        /* Adding some spacing between each item */
-        .container {
-            margin: 40px auto;
-        }
-
-        /* Hide future roadmap entries */
-        .hidden {
-            display: none;
-        }
-
-        /* Mobile-friendly layout */
-        @media screen and (max-width: 600px) {
-            .timeline-content {
-                padding-left: 30px;
-                padding-right: 30px;
-            }
-        }
-    </style>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>What’s new | CloudClearance</title>
+	<meta name="description" content="The history of CloudClearance updates.">
+	<meta property="og:title" content="What’s new | CloudClearance">
+	<meta property="og:description" content="The history of CloudClearance updates.">
+	<meta property="og:image" content="https://czelflo.github.io/CloudClearance/assets/logo.jpg">
+	<link rel="icon" type="image/png" href="assets/favicon.png">
+	<link rel="stylesheet" href="styles.css">
+	<script src="script.js"></script>
 </head>
 <body>
-    <!-- Header Section -->
-    <header>
-        <h1>☁️ CloudClearance - Roadmap</h1>
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="commands.html">Commands</a>
-            <a href="roadmap.html">Roadmap</a>
-            <a href="community.html">Community</a>
-        </nav>
-    </header>
-
-    <!-- Timeline Section -->
-    <div class="container">
-        <h2>🚀 CloudClearance Development Roadmap</h2>
-        <p>Here is a chronological overview of the upcoming features, improvements, and ideas for CloudClearance.</p>
-
-        <div class="timeline">
-            <!-- Official bot launch with special animation -->
-            <div class="timeline-content launch">
-                <h3>October 2024</h3>
-                <p><strong>Official Launch:</strong> CloudClearance bot will be officially launched with the following commands: <code>/metar</code>, <code>/taf</code>, and <code>/airportinfo</code>.</p>
-                <p><strong>New Features:</strong> Real-time integration with aviation services for live METAR, TAF, and airport information.</p>
-            </div>
-
-            <!-- New commands in November -->
-            <div class="timeline-content">
-                <h3>November 2024</h3>
-                <p><strong>New Features:</strong> Addition of new commands to expand bot functionality.</p>
-            </div>
-
-            <!-- Latest updates in December -->
-            <div class="timeline-content">
-                <h3>December 2024</h3>
-                <p><strong>New Features:</strong> Addition of <code>/flightstatus</code> to check real-time flight status, including departure/arrival times, altitude, and speed. ✈️</p>
-                <p><strong>Improvements:</strong> The <code>/taf</code> command is live again after bug fixes. 🌟</p>
-                <p><strong>Ongoing Work:</strong> Further improvements to <code>/flightstatus</code> for better accuracy. ⚙️</p>
-            </div>
-
-            <div class="timeline-content hidden">
-                <h3>Q1 2025</h3>
-                <p><strong>Planned:</strong> User dashboard to visualize bot usage and statistics.</p>
-                <p><strong>Ideas:</strong> Integration of a graphical interface for viewing METAR data.</p>
-            </div>
-
-            <div class="timeline-content hidden">
-                <h3>Q2 2025</h3>
-                <p><strong>Planned:</strong> Interactive maps for real-time airport information and weather data.</p>
-                <p><strong>Ideas:</strong> Live notifications for weather updates at preferred airports.</p>
-            </div>
-        </div>
-
-        <p>We are open to suggestions! Join our <a href="community.html">community</a> to share your ideas and feedback.</p>
-    </div>
-
-    <footer>
-        <p>&copy; 2024 CloudClearance. All rights reserved.</p>
-    </footer>
+	<header class="top">
+		<div class="wrap">
+			<a class="brand" href="index.html"><img src="assets/logo.jpg" alt="" width="40" height="40">CloudClearance</a>
+			<nav>
+				<a href="commands.html"><span lang="en">Commands</span><span lang="fr">Commandes</span></a>
+				<a href="roadmap.html" aria-current="page"><span lang="en">What’s new</span><span lang="fr">Nouveautés</span></a>
+				<a href="community.html"><span lang="en">Support</span><span lang="fr">Aide</span></a>
+			</nav>
+			<button class="language" type="button"><span lang="en">Français</span><span lang="fr">English</span></button>
+		</div>
+	</header>
+	<main>
+		<div class="page-title"><div class="wrap">
+			<h1><span lang="en">What’s new</span><span lang="fr">Nouveautés</span></h1>
+			<p><span lang="en">Every update of the bot, latest first.</span><span lang="fr">Les mises à jour du bot, de la plus récente à la plus ancienne.</span></p>
+		</div></div>
+		<div class="wrap page">
+		<ol class="releases">
+			<li class="release">
+				<time datetime="2026-12"><span lang="en">December 2026</span><span lang="fr">Décembre 2026</span></time>
+				<div>
+					<h2><span lang="en">A complete redesign</span><span lang="fr">Une refonte complète</span></h2>
+					<ul>
+						<li><span lang="en">METAR and TAF are fully decoded, with a colour for each flight category.</span><span lang="fr">Les METAR et TAF sont entièrement décodés, avec une couleur par catégorie de vol.</span></li>
+						<li><span lang="en">New commands: <code>/runway</code>, <code>/ivao</code> and <code>/favorite</code>.</span><span lang="fr">Nouvelles commandes : <code>/runway</code>, <code>/ivao</code> et <code>/favorite</code>.</span></li>
+						<li><span lang="en"><code>/vatsim</code> now shows a whole airport: controllers, ATIS, departures and arrivals.</span><span lang="fr"><code>/vatsim</code> affiche maintenant tout un aéroport : contrôleurs, ATIS, départs et arrivées.</span></li>
+						<li><span lang="en">Buttons to go from the weather to the runways, the airport or the online traffic.</span><span lang="fr">Des boutons pour passer de la météo aux pistes, à l’aéroport ou au trafic en ligne.</span></li>
+						<li><span lang="en">Airports can be found by name, and the bot answers in French or English.</span><span lang="fr">Les aéroports se cherchent par nom, et le bot répond en français ou en anglais.</span></li>
+						<li><span lang="en"><code>/flightstatus</code> shows the delay, terminal, gate and progress.</span><span lang="fr"><code>/flightstatus</code> affiche le retard, le terminal, la porte et la progression.</span></li>
+					</ul>
+				</div>
+			</li>
+			<li class="release">
+				<time datetime="2024-12"><span lang="en">December 2024</span><span lang="fr">Décembre 2024</span></time>
+				<div>
+					<h2><span lang="en">Real flights</span><span lang="fr">Les vols réels</span></h2>
+					<ul>
+						<li><span lang="en">New command: <code>/flightstatus</code>.</span><span lang="fr">Nouvelle commande : <code>/flightstatus</code>.</span></li>
+						<li><span lang="en"><code>/taf</code> is back after a fix.</span><span lang="fr"><code>/taf</code> est de retour après une correction.</span></li>
+					</ul>
+				</div>
+			</li>
+			<li class="release">
+				<time datetime="2024-10"><span lang="en">October 2024</span><span lang="fr">Octobre 2024</span></time>
+				<div>
+					<h2><span lang="en">Official launch</span><span lang="fr">Lancement officiel</span></h2>
+					<ul>
+						<li><span lang="en">First commands: <code>/metar</code>, <code>/taf</code> and <code>/airportinfo</code>.</span><span lang="fr">Premières commandes : <code>/metar</code>, <code>/taf</code> et <code>/airportinfo</code>.</span></li>
+					</ul>
+				</div>
+			</li>
+		</ol>
+		</div>
+	</main>
+	<footer>
+		<div class="wrap">
+			<p><span lang="en">CloudClearance is made for flight simulation and curiosity. Never use it for real-world navigation.</span><span lang="fr">CloudClearance est fait pour la simulation et la curiosité. Ne l’utilise jamais pour la navigation réelle.</span></p>
+			<nav>
+				<a href="privacy-policy.html"><span lang="en">Privacy policy</span><span lang="fr">Confidentialité</span></a>
+				<a href="terms-of-service.html"><span lang="en">Terms of service</span><span lang="fr">Conditions d’utilisation</span></a>
+				<a href="https://github.com/cZelflo/CloudClearance">GitHub</a>
+				<a href="https://github.com/sponsors/czelflo"><span lang="en">Support the project</span><span lang="fr">Soutenir le projet</span></a>
+			</nav>
+		</div>
+	</footer>
 </body>
 </html>

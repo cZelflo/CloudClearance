@@ -1,54 +1,70 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-lang="en" data-title-en="Privacy policy | CloudClearance" data-title-fr="Confidentialité | CloudClearance">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy</title>
-    <link rel="stylesheet" href="styles.css">
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Privacy policy | CloudClearance</title>
+	<meta name="description" content="What CloudClearance stores, why, and how to have it deleted.">
+	<meta property="og:title" content="Privacy policy | CloudClearance">
+	<meta property="og:description" content="What CloudClearance stores, why, and how to have it deleted.">
+	<meta property="og:image" content="https://czelflo.github.io/CloudClearance/assets/logo.jpg">
+	<link rel="icon" type="image/png" href="assets/favicon.png">
+	<link rel="stylesheet" href="styles.css">
+	<script src="script.js"></script>
 </head>
 <body>
-    <div class="container">
-        <h1>CloudClearance Privacy Policy</h1>
-        <p>Effective Date: July 22, 2024</p>
-        <p>This Privacy Policy explains how CloudClearance collects, uses, and protects user information.</p>
-
-        <h2>1. Information We Collect</h2>
-        <p>We collect the following types of information when you use our bot:</p>
-        <ul>
-            <li>Basic Discord account information: username, user ID.</li>
-            <li>Command information: weather requests and airport inquiries made by users.</li>
-            <li>Chat messages: the bot reads messages sent in the chat to respond to commands.</li>
-            <li>API Data: weather data obtained via the CheckWX API and airport information via the AirportDB API.</li>
-        </ul>
-
-        <h2>2. Use of Information</h2>
-        <p>The information we collect is used to:</p>
-        <ul>
-            <li>Provide accurate weather and airport information.</li>
-            <li>Improve and customize the features of our bot.</li>
-            <li>Analyze bot usage for future improvements.</li>
-        </ul>
-
-        <h2>3. Sharing of Information</h2>
-        <p>We do not share your personal information with third parties, except as required by law or to protect our rights. Additionally, users must adhere to the terms of service of the CheckWX API and the AirportDB API when utilizing features provided by CloudClearance that involve data retrieval from these sources.</p>
-
-        <h2>4. Data Security</h2>
-        <p>We implement security measures to protect your data from unauthorized access and disclosure.</p>
-
-        <h2>5. Your Rights</h2>
-        <p>You have the right to request access to, correction of, or deletion of your personal information.</p>
-
-        <h2>6. Limited Use</h2>
-        <p>The bot is intended for simulation purposes only and should not be used for real-life or critical decisions.</h2>
-
-        <h2>7. Changes to the Privacy Policy</h2>
-        <p>We reserve the right to modify this policy at any time. Changes will be posted on this page.</p>
-
-        <h2>8. Contact</h2>
-        <p>If you have any questions about this policy, please contact us at the following email address: cloudclearance.official@gmail.com.</p>
-    </div>
-    <footer>
-        <p>&copy; 2024 CloudClearance. All rights reserved.</p>
-    </footer>
+	<header class="top">
+		<div class="wrap">
+			<a class="brand" href="index.html"><img src="assets/logo.jpg" alt="" width="40" height="40">CloudClearance</a>
+			<nav>
+				<a href="commands.html"><span lang="en">Commands</span><span lang="fr">Commandes</span></a>
+				<a href="roadmap.html"><span lang="en">What’s new</span><span lang="fr">Nouveautés</span></a>
+				<a href="community.html"><span lang="en">Support</span><span lang="fr">Aide</span></a>
+			</nav>
+			<button class="language" type="button"><span lang="en">Français</span><span lang="fr">English</span></button>
+		</div>
+	</header>
+	<main>
+		<div class="page-title"><div class="wrap">
+			<h1><span lang="en">Privacy policy</span><span lang="fr">Politique de confidentialité</span></h1>
+			<p><span lang="en">Effective date: December 30, 2026</span><span lang="fr">En vigueur depuis le 30 décembre 2026</span></p>
+		</div></div>
+		<div class="wrap page legal">
+			<p><span lang="en">This policy explains what the CloudClearance bot stores, why, and how to have it deleted.</span><span lang="fr">Cette politique explique ce que le bot CloudClearance enregistre, pourquoi, et comment le faire supprimer.</span></p>
+			<h2><span lang="en">1. What the bot stores</span><span lang="fr">1. Ce que le bot enregistre</span></h2>
+			<ul>
+				<li><span lang="en"><strong>Command history:</strong> your Discord username, the name of the command or button, the date, and the server where it was used. The airport or flight you asked for is not stored.</span><span lang="fr"><strong>Historique des commandes :</strong> ton pseudo Discord, le nom de la commande ou du bouton, la date et le serveur où tu l’as utilisé. L’aéroport ou le vol demandé n’est pas enregistré.</span></li>
+				<li><span lang="en"><strong>Favourite airport:</strong> only if you use <code>/favorite set</code>. The bot then keeps your Discord user ID and the airport code.</span><span lang="fr"><strong>Terrain favori :</strong> seulement si tu utilises <code>/favorite set</code>. Le bot garde alors ton identifiant Discord et le code du terrain.</span></li>
+				<li><span lang="en"><strong>Servers:</strong> the name and ID of the servers the bot is on, and when it joins or leaves one.</span><span lang="fr"><strong>Serveurs :</strong> le nom et l’identifiant des serveurs où se trouve le bot, et la date à laquelle il en rejoint ou en quitte un.</span></li>
+			</ul>
+			<h2><span lang="en">2. What the bot does not do</span><span lang="fr">2. Ce que le bot ne fait pas</span></h2>
+			<p><span lang="en">The bot does not read the messages of your servers. It only receives the commands and buttons addressed to it. Your data is not sold and is not used for advertising.</span><span lang="fr">Le bot ne lit pas les messages de tes serveurs. Il reçoit seulement les commandes et les boutons qui lui sont destinés. Tes données ne sont pas vendues et ne servent pas à la publicité.</span></p>
+			<h2><span lang="en">3. What the data is used for</span><span lang="fr">3. À quoi servent ces données</span></h2>
+			<p><span lang="en">To answer your commands, remember your favourite airport, fix errors and see which commands are used.</span><span lang="fr">À répondre à tes commandes, à retenir ton terrain favori, à corriger les erreurs et à voir quelles commandes servent.</span></p>
+			<h2><span lang="en">4. Services used by the bot</span><span lang="fr">4. Services utilisés par le bot</span></h2>
+			<p><span lang="en">To answer you, the bot queries CheckWX, AirportDB, Airlabs, VATSIM and IVAO. It sends them only the airport code or flight number when one is needed, never your username or Discord ID. We do not share personal information with third parties, except as required by law or to protect our rights.</span><span lang="fr">Pour te répondre, le bot interroge CheckWX, AirportDB, Airlabs, VATSIM et IVAO. Il leur envoie seulement le code de l’aéroport ou le numéro de vol quand il le faut, jamais ton pseudo ni ton identifiant Discord. Nous ne partageons pas d’informations personnelles avec des tiers, sauf si la loi l’exige ou pour protéger nos droits.</span></p>
+			<h2><span lang="en">5. The support server</span><span lang="fr">5. Le serveur d’aide</span></h2>
+			<p><span lang="en">On the CloudClearance Discord server, a second bot handles moderation. It records arrivals and departures, sanctions (the member, the moderator, the reason and the date) and support tickets. Only the server team can read these records. A ticket is also visible to the person who opened it, for as long as it is open.</span><span lang="fr">Sur le serveur Discord CloudClearance, un second bot s’occupe de la modération. Il enregistre les arrivées et départs, les sanctions (le membre, le modérateur, la raison et la date) et les tickets d’aide. Seule l’équipe du serveur peut consulter ces informations. Un ticket est aussi visible par la personne qui l’a ouvert, tant qu’il reste ouvert.</span></p>
+			<h2><span lang="en">6. How long it is kept</span><span lang="fr">6. Durée de conservation</span></h2>
+			<p><span lang="en">Your favourite airport is deleted as soon as you use <code>/favorite remove</code>. The other records have no automatic expiry date: they are kept until they are no longer useful or until you ask for their deletion.</span><span lang="fr">Ton terrain favori est supprimé dès que tu utilises <code>/favorite remove</code>. Le reste n’a pas de date d’expiration automatique : il est gardé jusqu’à ce qu’il ne soit plus utile, ou jusqu’à ce que tu demandes sa suppression.</span></p>
+			<h2><span lang="en">7. Your rights</span><span lang="fr">7. Tes droits</span></h2>
+			<p><span lang="en">You can ask to see, correct or delete your data by writing to <a href="mailto:cloudclearance.official@gmail.com">cloudclearance.official@gmail.com</a>. Give your Discord username so that we can find it.</span><span lang="fr">Tu peux demander à voir, corriger ou supprimer tes données en écrivant à <a href="mailto:cloudclearance.official@gmail.com">cloudclearance.official@gmail.com</a>. Indique ton pseudo Discord pour que nous puissions les retrouver.</span></p>
+			<h2><span lang="en">8. This website</span><span lang="fr">8. Ce site</span></h2>
+			<p><span lang="en">This site is hosted by GitHub Pages and sets no cookies. If you change the language, your choice is saved in your browser only.</span><span lang="fr">Ce site est hébergé par GitHub Pages et ne dépose aucun cookie. Si tu changes la langue, ton choix est enregistré uniquement dans ton navigateur.</span></p>
+			<h2><span lang="en">9. Changes</span><span lang="fr">9. Modifications</span></h2>
+			<p><span lang="en">We may change this policy. Changes are posted on this page with a new effective date.</span><span lang="fr">Cette politique peut évoluer. Les changements sont publiés sur cette page avec une nouvelle date.</span></p>
+		</div>
+	</main>
+	<footer>
+		<div class="wrap">
+			<p><span lang="en">CloudClearance is made for flight simulation and curiosity. Never use it for real-world navigation.</span><span lang="fr">CloudClearance est fait pour la simulation et la curiosité. Ne l’utilise jamais pour la navigation réelle.</span></p>
+			<nav>
+				<a href="privacy-policy.html"><span lang="en">Privacy policy</span><span lang="fr">Confidentialité</span></a>
+				<a href="terms-of-service.html"><span lang="en">Terms of service</span><span lang="fr">Conditions d’utilisation</span></a>
+				<a href="https://github.com/cZelflo/CloudClearance">GitHub</a>
+				<a href="https://github.com/sponsors/czelflo"><span lang="en">Support the project</span><span lang="fr">Soutenir le projet</span></a>
+			</nav>
+		</div>
+	</footer>
 </body>
 </html>

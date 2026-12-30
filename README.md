@@ -1,52 +1,25 @@
-# CloudClearance Discord Bot
+# CloudClearance
 
-Welcome to CloudClearance, your specialized Discord bot for aviation information. With CloudClearance, you can easily retrieve METAR data and detailed airport information using simple commands. Add CloudClearance to your server to enjoy these features directly on Discord.
+The aviation bot for Discord: decoded METAR and TAF, runway wind, airports, real flights, and live VATSIM and IVAO traffic. It answers in English or French.
 
-## Features
+[Website](https://czelflo.github.io/CloudClearance/) · [Add to Discord](https://discord.com/oauth2/authorize?client_id=1040365486153662474&permissions=2147486784&integration_type=0&scope=bot) · [Support server](https://discord.com/invite/gPuvyGdUpa)
 
-### Available Commands
+This repository contains the website, not the bot's code.
 
-#### `/metar`
-- **Description:** Get the METAR for a given airport ICAO code.
-- **Usage:**
-  - **Command:** `/metar`
-  - **Options:**
-    - `icao` (required): The ICAO code of the airport (4 characters).
-  - **Example:** `/metar icao:LFPG`
+## Commands
 
-#### `/airportinfo`
-- **Description:** Get detailed information about an airport by ICAO code.
-- **Usage:**
-  - **Command:** `/airportinfo`
-  - **Options:**
-    - `icao` (required): The ICAO code of the airport (4 characters).
-  - **Example:** `/airportinfo icao:LFPG`
+| Command | What it does |
+|---|---|
+| `/metar`, `/taf` | Current weather and forecast, decoded |
+| `/runway` | Headwind and crosswind on each runway |
+| `/airportinfo` | Runways, frequencies and navaids |
+| `/flightstatus` | A real flight: times, delay, gate and progress |
+| `/vatsim`, `/ivao` | Live traffic and controllers, by airport or callsign |
+| `/favorite` | Saves your airport, so `/metar` alone is enough |
+| `/utc`, `/help`, `/info`, `/ping` | UTC time, help and information |
 
-#### `/help`
-- **Description:** List all available commands.
-- **Usage:**
-  - **Command:** `/help`
-
-## How to Add CloudClearance to Your Server
-
-1. Click the button below to invite CloudClearance to your Discord server.
-2. Follow the instructions to authorize the bot and select the server you want to add it to.
-3. CloudClearance will be ready to use as soon as the authorization is complete.
-
-[Add CloudClearance to your server](https://czelflo.github.io/CloudClearance/)
-
-## Configuration
-
-CloudClearance is ready to use as soon as it is added to your server. No additional configuration is required to start using its features.
-
-## Support
-
-If you have any questions or issues with CloudClearance, feel free to contact us via our [support Discord server](https://discord.com/invite/gPuvyGdUpa).
+For flight simulation only. Never use it for real-world navigation.
 
 ## License
 
-CloudClearance is distributed under the MIT License. For more information, please see the `LICENSE` file in the GitHub repository.
-
----
-
-Thank you for choosing CloudClearance for your aviation information needs on Discord! We hope you enjoy the features our bot provides.
+MIT, see [LICENSE.md](LICENSE.md). The fonts in `assets/fonts` have their own licence, in `assets/fonts/LICENSES.txt`.

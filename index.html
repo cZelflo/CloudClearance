@@ -1,56 +1,107 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-lang="en" data-title-en="CloudClearance, the aviation bot for Discord" data-title-fr="CloudClearance, le bot aviation pour Discord">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CloudClearance | Discord Bot</title>
-    <link rel="icon" type="image/png" href="https://i.imgur.com/RJDK212.png">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <link rel="stylesheet" href="styles.css"> <!-- Link to the external CSS file -->
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>CloudClearance, the aviation bot for Discord</title>
+	<meta name="description" content="Decoded METAR and TAF, runway wind, airports, real flights and live VATSIM and IVAO traffic, right in Discord.">
+	<meta property="og:title" content="CloudClearance, the aviation bot for Discord">
+	<meta property="og:description" content="Decoded METAR and TAF, runway wind, airports, real flights and live VATSIM and IVAO traffic, right in Discord.">
+	<meta property="og:image" content="https://czelflo.github.io/CloudClearance/assets/logo.jpg">
+	<link rel="icon" type="image/png" href="assets/favicon.png">
+	<link rel="stylesheet" href="styles.css">
+	<script src="script.js"></script>
 </head>
 <body>
-    <!-- Header Section -->
-    <header>
-        <h1>☁️ CloudClearance</h1>
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="commands.html">Commands</a>
-            <a href="roadmap.html">Roadmap</a>
-            <a href="community.html">Community</a>
-        </nav>        
-    </header>
-
-    <!-- Main Content Section -->
-    <div class="container">
-        <p>Welcome to <strong>CloudClearance</strong>, your specialized Discord bot for aviation information. ✈️ Easily retrieve METAR data and detailed airport information with simple commands. Add CloudClearance to your server and enjoy these features directly on Discord.</p>
-
-        <h2>🌟 Features</h2>
-        
-        <p>Check out the <a href="commands.html">list of available commands</a> to see what CloudClearance can do.</p>
-
-        <h2>🚀 How to Add CloudClearance to Your Server</h2>
-        <p>1. Click the button below to invite CloudClearance to your Discord server.</p>
-        <p>2. Follow the instructions to authorize the bot and select the server you want to add it to.</p>
-        <p>3. CloudClearance will be ready to use as soon as the authorization is complete.</p>
-
-        <a href="https://discord.com/oauth2/authorize?client_id=1040365486153662474&permissions=2147486784&integration_type=0&scope=bot" class="btn" target="_blank">🚁 Invite Bot</a>
-
-        <h2>⚙️ Configuration</h2>
-        <p><i class="fas fa-cog"></i> CloudClearance is ready to use as soon as it is added to your server. No additional configuration is required to start using its features.</p>
-
-        <h2>📞 Support</h2>
-        <p><i class="fas fa-life-ring"></i> If you have any questions or issues with CloudClearance, feel free to contact us via our <a href="https://discord.com/invite/gPuvyGdUpa">support Discord server</a>.</p>
-
-        <h2>📜 License</h2>
-        <p><i class="fas fa-file-alt"></i> CloudClearance is distributed under the MIT License. For more information, please see the LICENSE file in the GitHub repository.</p>
-
-        <div class="links">
-            <a href="https://czelflo.github.io/CloudClearance/privacy-policy.html">Privacy Policy</a>
-            <a href="https://czelflo.github.io/CloudClearance/terms-of-service.html">Terms of Service</a>
-        </div>
-    </div>
-    <footer>
-        <p>&copy; 2024 CloudClearance. All rights reserved.</p>
-    </footer>
+	<header class="top">
+		<div class="wrap">
+			<a class="brand" href="index.html"><img src="assets/logo.jpg" alt="" width="40" height="40">CloudClearance</a>
+			<nav>
+				<a href="commands.html"><span lang="en">Commands</span><span lang="fr">Commandes</span></a>
+				<a href="roadmap.html"><span lang="en">What’s new</span><span lang="fr">Nouveautés</span></a>
+				<a href="community.html"><span lang="en">Support</span><span lang="fr">Aide</span></a>
+			</nav>
+			<button class="language" type="button"><span lang="en">Français</span><span lang="fr">English</span></button>
+		</div>
+	</header>
+	<main>
+		<div class="hero"><div class="wrap">
+			<h1><span lang="en">Aviation weather, in plain words, on Discord</span><span lang="fr">La météo aviation en clair, sur Discord</span></h1>
+			<p class="lead"><span lang="en">CloudClearance decodes airport weather, works out the runway wind, and follows real and simulated flights.</span><span lang="fr">CloudClearance décode la météo des aéroports, calcule le vent sur chaque piste et suit les vols réels ou simulés.</span></p>
+			<div class="metar">
+				<p class="metar-hint" id="hint"><span lang="en">Select any part of this report from Nantes to see what it says.</span><span lang="fr">Choisis un morceau de ce bulletin de Nantes pour voir ce qu’il veut dire.</span></p>
+				<div class="groups" role="group" aria-labelledby="hint">
+					<button type="button" aria-pressed="false">METAR</button>
+					<button type="button" aria-pressed="false">LFRS</button>
+					<button type="button" aria-pressed="false">302000Z</button>
+					<button type="button" aria-pressed="false">AUTO</button>
+					<button type="button" aria-pressed="true">24008KT</button>
+					<button type="button" aria-pressed="false">9999</button>
+					<button type="button" aria-pressed="false">FEW035</button>
+					<button type="button" aria-pressed="false">SCT048</button>
+					<button type="button" aria-pressed="false">08/06</button>
+					<button type="button" aria-pressed="false">Q1006</button>
+				</div>
+				<div class="meanings" aria-live="polite">
+					<p><span lang="en">This is a METAR: the weather report an airport publishes every 30 or 60 minutes.</span><span lang="fr">Ceci est un METAR : le bulletin météo qu’un aéroport publie toutes les 30 ou 60 minutes.</span></p>
+					<p><span lang="en">LFRS is the code of the airport: Nantes Atlantique, in France.</span><span lang="fr">LFRS est le code de l’aéroport : Nantes Atlantique, en France.</span></p>
+					<p><span lang="en">Observed on the 30th of the month, at 20:00 UTC.</span><span lang="fr">Observé le 30 du mois, à 20 h 00 UTC.</span></p>
+					<p><span lang="en">Written by an automatic station, without a human observer.</span><span lang="fr">Rédigé par une station automatique, sans observateur humain.</span></p>
+					<p class="shown"><span lang="en">The wind blows from 240°, the south-west, at 8 knots.</span><span lang="fr">Le vent vient du 240°, le sud-ouest, à 8 nœuds.</span></p>
+					<p><span lang="en">Visibility is 10 km or more.</span><span lang="fr">La visibilité est de 10 km ou plus.</span></p>
+					<p><span lang="en">A few clouds at 3,500 feet.</span><span lang="fr">Quelques nuages à 3 500 pieds.</span></p>
+					<p><span lang="en">Scattered clouds at 4,800 feet.</span><span lang="fr">Nuages épars à 4 800 pieds.</span></p>
+					<p><span lang="en">The air is at 8 °C and the dew point at 6 °C.</span><span lang="fr">L’air est à 8 °C et le point de rosée à 6 °C.</span></p>
+					<p><span lang="en">The pressure to set on the altimeter: 1006 hPa.</span><span lang="fr">La pression à régler sur l’altimètre : 1006 hPa.</span></p>
+				</div>
+			</div>
+			<div class="actions">
+				<a class="button" href="https://discord.com/oauth2/authorize?client_id=1040365486153662474&amp;permissions=2147486784&amp;integration_type=0&amp;scope=bot"><span lang="en">Add to Discord</span><span lang="fr">Ajouter à Discord</span></a>
+				<a href="commands.html"><span lang="en">See the 12 commands</span><span lang="fr">Voir les 12 commandes</span></a>
+			</div>
+		</div></div>
+		<div class="threshold"></div>
+		<section class="block"><div class="wrap split">
+			<div>
+				<h2><span lang="en">What else it can tell you</span><span lang="fr">Ce qu’il sait faire d’autre</span></h2>
+				<ul class="tasks">
+					<li><b><span lang="en">Runway wind</span><span lang="fr">Vent sur la piste</span></b> <span lang="en">Headwind and crosswind for every runway, best one first.</span><span lang="fr">Vent de face et de travers pour chaque piste, la meilleure en premier.</span></li>
+					<li><b><span lang="en">Airports</span><span lang="fr">Aéroports</span></b> <span lang="en">Runways, frequencies and navaids. Search by name or by code.</span><span lang="fr">Pistes, fréquences et balises. Cherche par nom ou par code.</span></li>
+					<li><b><span lang="en">Real flights</span><span lang="fr">Vols réels</span></b> <span lang="en">Times, delay, terminal, gate and progress.</span><span lang="fr">Horaires, retard, terminal, porte et progression.</span></li>
+					<li><b><span lang="en">VATSIM and IVAO</span><span lang="fr">VATSIM et IVAO</span></b> <span lang="en">Who is flying and who is controlling, live.</span><span lang="fr">Qui vole et qui contrôle, en direct.</span></li>
+				</ul>
+			</div>
+			<figure class="discord">
+				<figcaption><code>/runway</code> <span lang="en">for Nantes, as the bot answers it</span><span lang="fr">pour Nantes, tel que le bot répond</span></figcaption>
+				<div class="embed">
+					<p><strong><span lang="en">🧭 Runway wind, LFRS Nantes Atlantique Airport</span><span lang="fr">🧭 Vent piste, LFRS Nantes Atlantique Airport</span></strong></p>
+					<p>💨 <strong>240° / 8 kt</strong></p>
+					<p>✅ <strong><span lang="en">Runway 21</span><span lang="fr">Piste 21</span></strong>, 2900 m<br><span lang="en">⬇️ head 7 kt, ↔️ cross 4 kt from the right</span><span lang="fr">⬇️ face 7 kt, ↔️ travers 4 kt de droite</span></p>
+					<p>▫️ <strong><span lang="en">Runway 03</span><span lang="fr">Piste 03</span></strong>, 2900 m<br><span lang="en">⬆️ tail 7 kt, ↔️ cross 4 kt from the left</span><span lang="fr">⬆️ arrière 7 kt, ↔️ travers 4 kt de gauche</span></p>
+					<p class="note"><span lang="en">Calculated from the METAR, for guidance only.</span><span lang="fr">Calculé à partir du METAR, à titre indicatif.</span></p>
+				</div>
+				<div class="tabs" aria-hidden="true"><span class="tab">METAR</span><span class="tab">TAF</span><span class="tab on"><span lang="en">Runway wind</span><span lang="fr">Vent piste</span></span><span class="tab"><span lang="en">Airport</span><span lang="fr">Aéroport</span></span></div>
+			</figure>
+		</div></section>
+		<section class="block ready"><div class="wrap">
+			<div>
+				<h2><span lang="en">Ready as soon as it joins</span><span lang="fr">Prêt dès son arrivée</span></h2>
+				<p style="margin-top:1.25rem"><span lang="en">Pick your server, accept, and type <code>/metar</code>. There is nothing to configure.</span><span lang="fr">Choisis ton serveur, accepte, puis tape <code>/metar</code>. Il n’y a rien à configurer.</span></p>
+				<p><span lang="en">It answers each person in French or English, following their Discord language. It cannot read your messages: it only sees the commands sent to it.</span><span lang="fr">Il répond à chacun en français ou en anglais, selon la langue de son Discord. Il ne peut pas lire tes messages : il ne voit que les commandes qu’on lui envoie.</span></p>
+				<a class="button" href="https://discord.com/oauth2/authorize?client_id=1040365486153662474&amp;permissions=2147486784&amp;integration_type=0&amp;scope=bot"><span lang="en">Add to Discord</span><span lang="fr">Ajouter à Discord</span></a>
+			</div>
+		</div></section>
+	</main>
+	<footer>
+		<div class="wrap">
+			<p><span lang="en">CloudClearance is made for flight simulation and curiosity. Never use it for real-world navigation.</span><span lang="fr">CloudClearance est fait pour la simulation et la curiosité. Ne l’utilise jamais pour la navigation réelle.</span></p>
+			<nav>
+				<a href="privacy-policy.html"><span lang="en">Privacy policy</span><span lang="fr">Confidentialité</span></a>
+				<a href="terms-of-service.html"><span lang="en">Terms of service</span><span lang="fr">Conditions d’utilisation</span></a>
+				<a href="https://github.com/cZelflo/CloudClearance">GitHub</a>
+				<a href="https://github.com/sponsors/czelflo"><span lang="en">Support the project</span><span lang="fr">Soutenir le projet</span></a>
+			</nav>
+		</div>
+	</footer>
 </body>
 </html>
