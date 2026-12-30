@@ -2,7 +2,7 @@
 
 The aviation bot for Discord: decoded METAR and TAF, runway wind, airports, real flights, and live VATSIM and IVAO traffic. It answers in English or French.
 
-[Website](https://czelflo.github.io/CloudClearance/) · [Add to Discord](https://discord.com/oauth2/authorize?client_id=1040365486153662474&permissions=2147486784&integration_type=0&scope=bot) · [Support server](https://discord.com/invite/gPuvyGdUpa)
+[Website](https://czelflo.github.io/CloudClearance/) · [Add to Discord](https://discord.com/oauth2/authorize?client_id=1040365486153662474) · [Support server](https://discord.com/invite/gPuvyGdUpa)
 
 This repository contains the website, not the bot's code.
 
