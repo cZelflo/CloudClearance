@@ -4,10 +4,12 @@
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>Commands | CloudClearance</title>
-	<meta name="description" content="The 12 CloudClearance commands: METAR, TAF, runway wind, airports, flights, VATSIM and IVAO.">
+	<meta name="description" content="The 15 CloudClearance commands: METAR, TAF, runway wind, airports, flights, VATSIM and IVAO, events and unit conversion.">
 	<meta property="og:title" content="Commands | CloudClearance">
-	<meta property="og:description" content="The 12 CloudClearance commands: METAR, TAF, runway wind, airports, flights, VATSIM and IVAO.">
+	<meta property="og:description" content="The 15 CloudClearance commands: METAR, TAF, runway wind, airports, flights, VATSIM and IVAO, events and unit conversion.">
 	<meta property="og:image" content="https://czelflo.github.io/CloudClearance/assets/logo.jpg">
+	<meta property="og:url" content="https://czelflo.github.io/CloudClearance/commands.html">
+	<link rel="canonical" href="https://czelflo.github.io/CloudClearance/commands.html">
 	<link rel="icon" type="image/png" href="assets/favicon.png">
 	<link rel="stylesheet" href="styles.css">
 	<script src="script.js"></script>
@@ -18,6 +20,7 @@
 			<a class="brand" href="index.html"><img src="assets/logo.jpg" alt="" width="40" height="40">CloudClearance</a>
 			<nav>
 				<a href="commands.html" aria-current="page"><span lang="en">Commands</span><span lang="fr">Commandes</span></a>
+				<a href="decoder.html"><span lang="en">Decoder</span><span lang="fr">Décodeur</span></a>
 				<a href="roadmap.html"><span lang="en">What’s new</span><span lang="fr">Nouveautés</span></a>
 				<a href="community.html"><span lang="en">Support</span><span lang="fr">Aide</span></a>
 			</nav>
@@ -47,6 +50,11 @@
 				<dd><span lang="en">Headwind and crosswind on each runway, worked out from the latest METAR.</span><span lang="fr">Vent de face et de travers sur chaque piste, calculé avec le dernier METAR.</span>
 					<p class="example"><span lang="en">Example:</span><span lang="fr">Exemple :</span> <span class="line"><span lang="en"><code>/runway airport:LFRS</code></span><span lang="fr"><code>/runway terrain:LFRS</code></span></span></p></dd>
 			</div>
+			<div class="command">
+				<dt>/compare</dt>
+				<dd><span lang="en">The weather of two or three airports, side by side.</span><span lang="fr">La météo de deux ou trois aéroports, côte à côte.</span>
+					<p class="example"><span lang="en">Example:</span><span lang="fr">Exemple :</span> <span class="line"><span lang="en"><code>/compare airport1:LFRS airport2:LFRN</code></span><span lang="fr"><code>/compare terrain1:LFRS terrain2:LFRN</code></span></span></p></dd>
+			</div>
 		</dl>
 			<h2><span lang="en">Airports and flights</span><span lang="fr">Aéroports et vols</span></h2>
 			<dl class="commands">
@@ -73,6 +81,11 @@
 				<dd><span lang="en">The same, on IVAO.</span><span lang="fr">La même chose, sur IVAO.</span>
 					<p class="example"><span lang="en">Example:</span><span lang="fr">Exemple :</span> <span class="line"><span lang="en"><code>/ivao airport airport:LFPG</code></span><span lang="fr"><code>/ivao terrain terrain:LFPG</code></span></span></p></dd>
 			</div>
+			<div class="command">
+				<dt>/events</dt>
+				<dd><span lang="en">Upcoming VATSIM events, shown in your time zone. Add an airport to see only its events.</span><span lang="fr">Les prochains événements VATSIM, affichés à ton heure. Ajoute un aéroport pour ne voir que les siens.</span>
+					<p class="example"><span lang="en">Example:</span><span lang="fr">Exemple :</span> <span class="line"><span lang="en"><code>/events</code></span><span lang="fr"><code>/events</code></span></span><span class="line"><span lang="en"><code>/events airport:LFPG</code></span><span lang="fr"><code>/events terrain:LFPG</code></span></span></p></dd>
+			</div>
 		</dl>
 			<h2><span lang="en">General</span><span lang="fr">Général</span></h2>
 			<dl class="commands">
@@ -84,6 +97,11 @@
 			<div class="command">
 				<dt>/utc</dt>
 				<dd><span lang="en">The current UTC time, next to your local time.</span><span lang="fr">L’heure UTC, à côté de ton heure locale.</span></dd>
+			</div>
+			<div class="command">
+				<dt>/convert</dt>
+				<dd><span lang="en">Converts altitudes, distances, speeds, pressures and temperatures. For fuel, it also goes from litres to kilos and back.</span><span lang="fr">Convertit altitudes, distances, vitesses, pressions et températures. Pour le carburant, il passe aussi des litres aux kilos, et inversement.</span>
+					<p class="example"><span lang="en">Example:</span><span lang="fr">Exemple :</span> <span class="line"><span lang="en"><code>/convert value:35000 unit:ft</code></span><span lang="fr"><code>/convert valeur:35000 unité:ft</code></span></span></p></dd>
 			</div>
 			<div class="command">
 				<dt>/help</dt>

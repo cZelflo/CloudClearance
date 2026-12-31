@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-title-en="METAR decoder | CloudClearance" data-title-fr="Décodeur de METAR | CloudClearance">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>METAR decoder | CloudClearance</title>
+	<meta name="description" content="Paste a METAR or TAF and read it in plain words, in English or French. Décodeur de METAR et de TAF, en français et en anglais.">
+	<meta property="og:title" content="METAR decoder | CloudClearance">
+	<meta property="og:description" content="Paste a METAR or TAF and read it in plain words, in English or French. Décodeur de METAR et de TAF, en français et en anglais.">
+	<meta property="og:image" content="https://czelflo.github.io/CloudClearance/assets/logo.jpg">
+	<meta property="og:url" content="https://czelflo.github.io/CloudClearance/decoder.html">
+	<link rel="canonical" href="https://czelflo.github.io/CloudClearance/decoder.html">
+	<link rel="icon" type="image/png" href="assets/favicon.png">
+	<link rel="stylesheet" href="styles.css">
+	<script src="script.js"></script>
+	<script src="decoder.js"></script>
+</head>
+<body>
+	<header class="top">
+		<div class="wrap">
+			<a class="brand" href="index.html"><img src="assets/logo.jpg" alt="" width="40" height="40">CloudClearance</a>
+			<nav>
+				<a href="commands.html"><span lang="en">Commands</span><span lang="fr">Commandes</span></a>
+				<a href="decoder.html" aria-current="page"><span lang="en">Decoder</span><span lang="fr">Décodeur</span></a>
+				<a href="roadmap.html"><span lang="en">What’s new</span><span lang="fr">Nouveautés</span></a>
+				<a href="community.html"><span lang="en">Support</span><span lang="fr">Aide</span></a>
+			</nav>
+			<button class="language" type="button"><span lang="en">Français</span><span lang="fr">English</span></button>
+		</div>
+	</header>
+	<main>
+		<div class="page-title"><div class="wrap">
+			<h1><span lang="en">METAR decoder</span><span lang="fr">Décodeur de METAR</span></h1>
+			<p><span lang="en">Paste an airport weather report and read it in plain words. Forecasts (TAF) work too.</span><span lang="fr">Colle le bulletin météo d’un aéroport et lis-le en clair. Les prévisions (TAF) marchent aussi.</span></p>
+			<form class="decoder">
+				<label for="report"><span lang="en">Your report</span><span lang="fr">Ton bulletin</span></label>
+				<textarea id="report" rows="3" maxlength="3000" spellcheck="false" autocapitalize="characters" autocomplete="off">METAR LFPG 120630Z 24015G27KT 1500 +SHRA BKN008 OVC015CB 11/10 Q0998 TEMPO 0800 TSRA</textarea>
+				<button class="button" type="submit"><span lang="en">Decode</span><span lang="fr">Décoder</span></button>
+			</form>
+		</div></div>
+		<div class="wrap page">
+			<p class="decoder-status" role="status"></p>
+			<dl class="commands decoded"></dl>
+			<noscript><p>The decoder needs JavaScript. / Le décodeur a besoin de JavaScript.</p></noscript>
+			<h2><span lang="en">Get the latest report on Discord</span><span lang="fr">Avoir le dernier bulletin sur Discord</span></h2>
+			<p class="after-title"><span lang="en">With CloudClearance, type <code>/metar</code> and the name of an airport: the bot finds the latest report and decodes it.</span><span lang="fr">Avec CloudClearance, tape <code>/metar</code> et le nom d’un aéroport : le bot trouve le dernier bulletin et le décode.</span></p>
+			<p class="after-title"><a class="button" href="https://discord.com/oauth2/authorize?client_id=1040365486153662474"><span lang="en">Add to Discord</span><span lang="fr">Ajouter à Discord</span></a></p>
+			<p class="after-title"><span lang="en">The text you paste stays in your browser: it is not sent anywhere.</span><span lang="fr">Le texte que tu colles reste dans ton navigateur : il n’est envoyé nulle part.</span></p>
+		</div>
+	</main>
+	<footer>
+		<div class="wrap">
+			<p><span lang="en">CloudClearance is made for flight simulation and curiosity. Never use it for real-world navigation.</span><span lang="fr">CloudClearance est fait pour la simulation et la curiosité. Ne l’utilise jamais pour la navigation réelle.</span></p>
+			<nav>
+				<a href="privacy-policy.html"><span lang="en">Privacy policy</span><span lang="fr">Confidentialité</span></a>
+				<a href="terms-of-service.html"><span lang="en">Terms of service</span><span lang="fr">Conditions d’utilisation</span></a>
+				<a href="https://github.com/cZelflo/CloudClearance">GitHub</a>
+				<a href="https://github.com/sponsors/czelflo"><span lang="en">Support the project</span><span lang="fr">Soutenir le projet</span></a>
+			</nav>
+		</div>
+	</footer>
+</body>
+</html>
